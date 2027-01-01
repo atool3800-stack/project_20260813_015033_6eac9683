@@ -22,9 +22,9 @@ and refreshed on a daily schedule (see [`.github/workflows/sync-readme.yml`](.gi
 ## 📊 Daily Efficiency Report
 
 <!-- EFFICIENCY_REPORT_START -->
-### 📊 Daily Efficiency Report — 2026-12-31
+### 📊 Daily Efficiency Report — 2027-01-01
 
-_Statistics window: **2026-12-30 07:04 UTC** → **2026-12-31 07:04 UTC** · generated 2026-12-31 07:04 UTC_
+_Statistics window: **2026-12-31 07:27 UTC** → **2027-01-01 07:27 UTC** · generated 2027-01-01 07:27 UTC_
 
 **Total events processed: 0**
 
